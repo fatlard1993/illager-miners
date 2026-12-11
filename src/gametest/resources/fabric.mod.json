@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "illager-miners-gametest",
+	"version": "1.0.0",
+	"name": "Illager Miners tests",
+	"description": "Loads the mod and joins a world, then sets each miner and each room down, and a hoard growing, and holds them to what the readme says.",
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-client-gametest": [
+			"justfatlard.illager_miners.gametest.SmokeTest",
+			"justfatlard.illager_miners.gametest.MinerBehaviour",
+			"justfatlard.illager_miners.gametest.RoomPlacing",
+			"justfatlard.illager_miners.gametest.HoardGrowing",
+			"justfatlard.illager_miners.gametest.DigAmbience",
+			"justfatlard.illager_miners.gametest.Showcase"
+		]
+	},
+	"depends": {
+		"illager-miners-justfatlard": "*",
+		"fabric-client-gametest-api-v1": "*"
+	}
+}
