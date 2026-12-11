@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "illager-miners-justfatlard:item/lookout_spawn_egg"
+  }
+}

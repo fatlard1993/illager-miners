@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "illager-miners-justfatlard",
+	"version": "${version}",
+	"name": "Illager Miners",
+	"description": "Illagers in hard hats working the abandoned mineshafts, with camps, ore depots and a foreman's vault dug off the corridors",
+	"authors": [
+		"justfatlard"
+	],
+	"contact": {
+		"homepage": "https://github.com/fatlard1993/illager-miners",
+		"sources": "https://github.com/fatlard1993/illager-miners",
+		"issues": "https://github.com/fatlard1993/illager-miners/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/illager-miners-justfatlard/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"justfatlard.illager_miners.IllagerMiners"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=${loaderVersion}",
+		"fabric-api": "${fabricApiVersion}",
+		"minecraft": "${minecraftDependency}",
+		"java": ">=25",
+		"pandorical": ">=15.20.0"
+	},
+	"breaks": {
+		"pandorical": "<15.0.0"
+	},
+	"custom": {
+		"modmenu": {
+			"links": {
+				"modmenu.donate": "https://github.com/sponsors/fatlard1993"
+			}
+		}
+	}
+}
