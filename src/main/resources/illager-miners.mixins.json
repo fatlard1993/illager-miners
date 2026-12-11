@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "justfatlard.illager_miners.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "MineshaftStructureMixin",
+    "StructurePiecesBuilderAccessor"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

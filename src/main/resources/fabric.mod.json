@@ -20,6 +20,9 @@
 			"justfatlard.illager_miners.IllagerMiners"
 		]
 	},
+	"mixins": [
+		"illager-miners.mixins.json"
+	],
 	"depends": {
 		"fabricloader": ">=${loaderVersion}",
 		"fabric-api": "${fabricApiVersion}",
@@ -29,6 +32,9 @@
 	},
 	"breaks": {
 		"pandorical": "<15.0.0"
+	},
+	"suggests": {
+		"loot-ender": "*"
 	},
 	"custom": {
 		"modmenu": {
