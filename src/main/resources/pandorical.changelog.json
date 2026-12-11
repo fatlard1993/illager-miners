@@ -1,0 +1,19 @@
+{
+	"overview": [
+		"Illagers have gone underground. Some abandoned mineshafts have a crew in hard hats working them now, with a camp, an ore depot, a foreman's office or a hoard dug off the corridors, and something worth having in each."
+	],
+	"versions": {
+		"1.0.0": [
+			"Illager miners work some of the abandoned mineshafts: diggers with pickaxes and shovels, lookouts with crossbows, and a foreman with a diamond pickaxe running the dig, each in a hard hat with a lamp on it.",
+			"Rooms dug off the side of a mineshaft corridor: a dig camp round a campfire, an ore depot with a loaded ore cart on its track, a foreman's office with a bell and the vault behind it, and a hoard of ore, each with its crew and its treasure.",
+			"The rooms' chests and the ore cart are ordinary loot chests, so with Loot Ender every player finds their own treasure in them.",
+			"A hoard keeps growing while its crew is alive and somebody is near enough for the mine to be running: another lump of ore every five minutes or so, mostly emeralds, now and then a diamond. Leave the crew at it for a bigger haul, or clear them and it stops.",
+			"The first lookout to see you blows a horn that brings the crew; a foreman rings the office bell, and everyone it calls glows for a few seconds so you can see them coming.",
+			"Diggers left alone get to work: they walk up to the rock face, swing their picks at it with the chips flying, rest and move on. All for show: a digger never breaks a block.",
+			"Every miner fights as strong as a plain vindicator or pillager, its pick or shovel hitting as hard as a vindicator's axe, and none carries enchanted gear. The foreman wears a bit of armour, and its diamond pickaxe never drops.",
+			"A crew at work is heard before it is seen: from up to about fifty blocks off, through the rock, you now and then catch illager voices, the strike of a pick, a slide of spoil or the rattle of a cart, from the crew's direction.",
+			"A spawn egg for each miner, among the other spawn eggs.",
+			"Without Pandorical on your client, the miners look like ordinary vindicators and pillagers, holding the same pickaxes, crossbows and lanterns."
+		]
+	}
+}
