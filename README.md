@@ -79,14 +79,16 @@ The rooms' chests and the ore cart are ordinary loot chests: they carry a loot t
 
 One for each miner, with the other spawn eggs in the creative menu.
 
-## Pandorical
+## For server owners
 
-Illager Miners goes on the server, and needs [Pandorical](https://github.com/fatlard1993/pandorical) there. Players see the hard hats, the lamps and the work clothes with Pandorical on their own client too. Without it, a miner looks like an ordinary vindicator or pillager, holding the same tools, crossbow and lantern, and fights exactly the same: nobody is shut out.
+### Pandorical
 
-## Compatibility
+Illager Miners goes on the server, and needs [Pandorical](https://github.com/fatlard1993/pandorical) there. Players see the hard hats, the lamps and the work clothes with Pandorical on their own client too, and a Java client needs it to join at all: the miners and their spawn eggs are new to the game's registries. A Bedrock player let in through [Pandorical Geyser](https://github.com/fatlard1993/pandorical-geyser) sees a miner as an ordinary vindicator or pillager, holding the same tools, crossbow and lantern, and fighting exactly the same.
+
+### Compatibility
 
 Targets the versions in this mod's `gradle.properties`.
 
-## License
+### License
 
 MIT

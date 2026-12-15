@@ -2,6 +2,7 @@
 	"overview": [
 		"Illagers have gone underground. Some abandoned mineshafts have a crew in hard hats working them now, with a camp, an ore depot, a foreman's office or a hoard dug off the corridors, and something worth having in each."
 	],
+	"group": "The world",
 	"versions": {
 		"1.0.0": [
 			"Illager miners work some of the abandoned mineshafts: diggers with pickaxes and shovels, lookouts with crossbows, and a foreman with a diamond pickaxe running the dig, each in a hard hat with a lamp on it.",
