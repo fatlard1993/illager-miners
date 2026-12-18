@@ -6,9 +6,7 @@ Illagers have gone underground.
 
 Some of the abandoned mineshafts are not as abandoned as they look. A crew of illagers in hard hats is working them: swinging at the rock face, sorting the ore, piling it up, and keeping the foreman's pay in a vault at the back. They have dug rooms of their own off the side of the old corridors, and what they have taken out of the rock is still in them. Leave a crew at it long enough and there is more.
 
-![Three illager miners side by side: a digger in a yellow hard hat and overalls, the foreman in a white hat and a high-visibility vest, and a lookout in orange with a crossbow and a lantern](screenshots/crew.png)
-![A dig camp seen from its doorway: bedrolls round a campfire, a crafting table, the camp chest, and the crew at home](screenshots/camp.png)
-![A foreman's office seen from its doorway: the foreman at the back between a lectern and a map table, in front of the vault wall, and a lookout and a digger either side of the way in](screenshots/office.png)
+![Three illager miners side by side: a digger in a yellow hard hat and overalls, the foreman in a white hat and a high-visibility vest, and a lookout in orange with a crossbow and a lantern](screenshots/crew.jpg)
 
 ## The miners
 
@@ -49,6 +47,9 @@ About three abandoned mineshafts in five have a room dug off one of their corrid
 - **Foreman's office.** Where the mine is run from: the bell, a lectern and a map table, shelves, and a door at the back into the vault, where the pay is kept. The foreman, a lookout and a digger. Never more than one to a mineshaft.
 - **Hoard.** Where the crew piles what it digs: bare rock walls with ore growing in them, and heaps of ore along their foot. Two diggers working the heaps, their foreman and a lookout on the door. Never more than one to a mineshaft. See [the hoard](#the-hoard).
 
+![A dig camp seen from its doorway: bedrolls round a campfire, a crafting table, the camp chest, and the crew at home](screenshots/camp.jpg)
+![A foreman's office seen from its doorway: the foreman at the back between a lectern and a map table, in front of the vault wall, and a lookout and a digger either side of the way in](screenshots/office.jpg)
+
 The badlands mineshafts, which come up to the surface, are left alone.
 
 Every room has its foreman with the crew: the office's runs the whole dig from behind the desk, and each other room has one of its own.
@@ -57,7 +58,7 @@ Every room keeps its crew until somebody clears it, and a cleared room stays cle
 
 ## The hoard
 
-![A hoard seen from its doorway, some hours into its growing: deepslate walls set with emerald, redstone, lapis, gold and copper ore, heaps of it along their foot, two diggers at home and the lookout by the way in](screenshots/hoard.png)
+![A hoard seen from its doorway, some hours into its growing: deepslate walls set with emerald, redstone, lapis, gold and copper ore, heaps of it along their foot, two diggers at home and the lookout by the way in](screenshots/hoard.jpg)
 
 A hoard keeps growing for as long as its crew is at work and the mine is running. While the room is loaded (somebody is near enough for the game to be running that part of the world) and at least one digger is at work within about eight blocks of it (its foreman nearby, or dazed), another lump of ore turns up in its walls or on the heaps every five minutes or so. Time with nobody near, or with the crew dead, does not count, and is not made up afterwards.
 
