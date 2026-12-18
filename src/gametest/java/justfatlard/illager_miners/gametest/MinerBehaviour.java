@@ -16,6 +16,12 @@ import justfatlard.pandorical.gametest.Smoke;
 import net.fabricmc.fabric.api.client.gametest.v1.FabricClientGameTest;
 import net.fabricmc.fabric.api.client.gametest.v1.context.ClientGameTestContext;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.world.item.context.UseOnContext;
+import net.minecraft.world.phys.AABB;
+import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.network.chat.contents.TranslatableContents;
 import net.minecraft.network.protocol.game.ClientboundAddEntityPacket;
 import net.minecraft.server.level.ServerLevel;
@@ -114,6 +120,17 @@ public final class MinerBehaviour implements FabricClientGameTest {
 
 					Item egg = Miners.egg(role);
 					check(SpawnEggItem.spawnsEntity(new ItemStack(egg), Miners.type(role)), role + "'s egg hatches something else");
+
+					// And hatches, used on the floor as a player uses one.
+					BlockPos ground = stage[0].offset(-4 + (slot - 1) * 4, 0, -6);
+					ItemStack held = new ItemStack(egg);
+					player.setItemInHand(InteractionHand.MAIN_HAND, held);
+					InteractionResult used = held.useOn(new UseOnContext(player, InteractionHand.MAIN_HAND,
+						new BlockHitResult(Vec3.atCenterOf(ground).add(0, 0.5, 0), Direction.UP, ground, false)));
+					List<? extends Mob> hatched = level.getEntities(Miners.type(role), new AABB(ground.above()).inflate(1.5), each -> true);
+					check(!hatched.isEmpty(), role + "'s egg used on the floor hatched nothing: " + used);
+					hatched.forEach(Entity::discard);
+					player.setItemInHand(InteractionHand.MAIN_HAND, ItemStack.EMPTY);
 				}
 
 				Mob foreman = (Mob) level.getEntity(spawned.get(MinerRole.FOREMAN));
