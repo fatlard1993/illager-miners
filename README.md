@@ -6,8 +6,6 @@ Illagers have gone underground.
 
 Some of the abandoned mineshafts are not as abandoned as they look. A crew of illagers in hard hats is working them: swinging at the rock face, sorting the ore, piling it up, and keeping the foreman's pay in a vault at the back. They have dug rooms of their own off the side of the old corridors, and what they have taken out of the rock is still in them. Leave a crew at it long enough and there is more.
 
-## Screenshots
-
 ![Three illager miners side by side: a digger in a yellow hard hat and overalls, the foreman in a white hat and a high-visibility vest, and a lookout in orange with a crossbow and a lantern](screenshots/crew.png)
 ![A dig camp seen from its doorway: bedrolls round a campfire, a crafting table, the camp chest, and the crew at home](screenshots/camp.png)
 ![A foreman's office seen from its doorway: the foreman at the back between a lectern and a map table, in front of the vault wall, and a lookout and a digger either side of the way in](screenshots/office.png)
@@ -86,10 +84,10 @@ A dazed digger never despawns, and stays where its work is. Lure one into a room
 Worth the trip down, without skipping anybody ahead:
 
 - **The camp chest**: food, torches, coal, iron and copper, rails, now and then a used pickaxe or a couple of emeralds.
-- **The ore cart**: raw iron, copper and gold, coal, redstone and lapis, a few ingots, sometimes a diamond, and track to take home.
+- **The ore cart**: raw iron, copper and gold, coal, redstone and lapis, a few iron ingots, emeralds and amethyst shards, sometimes a diamond, and track or a minecart to take home.
 - **The foreman's vault**: emeralds, gold and iron ingots, golden carrots, and one good thing: an enchanted book, an enchanted iron pickaxe, a golden apple, a spyglass, a name tag or a diamond or two.
 
-Diggers drop a bit of coal, lookouts a torch or two, and the foreman a handful of iron nuggets, emeralds and gold. A digger now and then drops its tool or its lantern, and a lookout its crossbow or its lantern. The foreman's diamond pickaxe never drops: it is how you know the foreman, not a prize.
+Diggers drop a bit of coal, lookouts a torch or two, either of them now and then an emerald, and the foreman a handful of iron nuggets, emeralds and gold. A digger now and then drops its tool or its lantern, and a lookout its crossbow or its lantern. The foreman's diamond pickaxe never drops: it is how you know the foreman, not a prize.
 
 The rooms' chests and the ore cart are ordinary loot chests: they carry a loot table and are rolled the first time somebody opens them. With [Loot Ender](https://github.com/fatlard1993/loot-ender) installed they are rolled per player like every other structure chest, so a second player through a cleared room still finds its treasure. Nothing to set up: it works off the loot tables the rooms already carry. Without it, the first player to open a chest gets what is in it.
 
@@ -101,7 +99,7 @@ One for each miner, with the other spawn eggs in the creative menu.
 
 ### Pandorical
 
-Illager Miners goes on the server, and needs [Pandorical](https://github.com/fatlard1993/pandorical) there. Players see the hard hats, the lamps and the work clothes with Pandorical on their own client too, and a Java client needs it to join at all: the miners and their spawn eggs are new to the game's registries. A Bedrock player let in through [Pandorical Geyser](https://github.com/fatlard1993/pandorical-geyser) sees a miner as an ordinary vindicator or pillager, holding the same tools, crossbow and lantern, and fighting exactly the same.
+Illager Miners goes on the server, and needs [Fabric API](https://modrinth.com/mod/fabric-api) and [Pandorical](https://github.com/fatlard1993/pandorical) there. Players see the hard hats, the lamps and the work clothes with Pandorical on their own client too, and a Java client needs it to join at all: the miners and their spawn eggs are new to the game's registries. A Bedrock player let in through [Pandorical Geyser](https://github.com/fatlard1993/pandorical-geyser) sees a miner as an ordinary vindicator or pillager, holding the same tools, crossbow and lantern, and fighting exactly the same.
 
 ### Rooms from before the foremen
 
