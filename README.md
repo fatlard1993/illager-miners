@@ -1,5 +1,7 @@
 # Illager Miners
 
+<a href="https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/illager-miners"><img src="https://fatlard1993.github.io/ender-index/badge.svg" alt="Listed on ender index" height="20"></a>
+
 Illagers have gone underground.
 
 Some of the abandoned mineshafts are not as abandoned as they look. A crew of illagers in hard hats is working them: swinging at the rock face, sorting the ore, piling it up, and keeping the foreman's pay in a vault at the back. They have dug rooms of their own off the side of the old corridors, and what they have taken out of the rock is still in them. Leave a crew at it long enough and there is more.
