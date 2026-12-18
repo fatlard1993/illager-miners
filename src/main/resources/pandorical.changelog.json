@@ -4,6 +4,9 @@
 	],
 	"group": "The world",
 	"versions": {
+		"1.0.2": [
+			"Every crew has its foreman, without whom its diggers wander, and a digger fed a poisonous potato is dazed: it works alone, piles ore up in the room round it, and goes for you only if it sees you break ore."
+		],
 		"1.0.0": [
 			"Illager miners work some of the abandoned mineshafts: diggers with pickaxes and shovels, lookouts with crossbows, and a foreman with a diamond pickaxe running the dig, each in a hard hat with a lamp on it.",
 			"Rooms dug off the side of a mineshaft corridor: a dig camp round a campfire, an ore depot with a loaded ore cart on its track, a foreman's office with a bell and the vault behind it, and a hoard of ore, each with its crew and its treasure.",
