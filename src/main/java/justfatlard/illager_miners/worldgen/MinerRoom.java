@@ -49,7 +49,8 @@ import org.jspecify.annotations.Nullable;
  *
  * <p>The room is walled, floored and roofed all round in its own materials, so it reads as dug and
  * shored up whatever it was cut into, cave or ore vein or aquifer: nothing gets in but through the
- * door. Each miner and each cart stands on one block, and one block is in one chunk, so each is put
+ * door. Every crew has its foreman with it, without whom its diggers do not work. Each miner and
+ * each cart stands on one block, and one block is in one chunk, so each is put
  * there exactly once however many chunks the room spans.
  */
 public class MinerRoom extends StructurePiece {
@@ -247,6 +248,7 @@ public class MinerRoom extends StructurePiece {
 		miner(level, random, chunkBB, MinerRole.DIGGER, 3, 1, 3);
 		miner(level, random, chunkBB, MinerRole.DIGGER, 5, 1, 6);
 		miner(level, random, chunkBB, MinerRole.LOOKOUT, 3, 1, 6);
+		miner(level, random, chunkBB, MinerRole.FOREMAN, 5, 1, 3);
 	}
 
 	private void depot(WorldGenLevel level, RandomSource random, BoundingBox chunkBB) {
@@ -273,6 +275,7 @@ public class MinerRoom extends StructurePiece {
 		miner(level, random, chunkBB, MinerRole.DIGGER, 2, 1, 3);
 		miner(level, random, chunkBB, MinerRole.DIGGER, 8, 1, 6);
 		miner(level, random, chunkBB, MinerRole.LOOKOUT, 5, 1, 7);
+		miner(level, random, chunkBB, MinerRole.FOREMAN, 5, 1, 3);
 	}
 
 	private void office(WorldGenLevel level, RandomSource random, BoundingBox chunkBB) {
@@ -306,8 +309,8 @@ public class MinerRoom extends StructurePiece {
 	}
 
 	/**
-	 * The crew's pile: bare rock, a few lumps of ore already in it, two diggers working it and a
-	 * lookout on the door. The room is handed to {@link Hoards} every time a chunk of it is written,
+	 * The crew's pile: bare rock, a few lumps of ore already in it, two diggers working it, their
+	 * foreman and a lookout on the door. The room is handed to {@link Hoards} every time a chunk of it is written,
 	 * which keeps one record of it however many chunks it spans, and grows more ore from there.
 	 */
 	private void hoard(WorldGenLevel level, RandomSource random, BoundingBox chunkBB) {
@@ -328,6 +331,7 @@ public class MinerRoom extends StructurePiece {
 		miner(level, random, chunkBB, MinerRole.DIGGER, 3, 1, 3);
 		miner(level, random, chunkBB, MinerRole.DIGGER, 5, 1, 5);
 		miner(level, random, chunkBB, MinerRole.LOOKOUT, 4, 1, 2);
+		miner(level, random, chunkBB, MinerRole.FOREMAN, 3, 1, 5);
 
 		Hoards.found(level.getLevel(), boundingBox, cells);
 	}

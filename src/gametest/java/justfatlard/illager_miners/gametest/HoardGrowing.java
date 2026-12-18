@@ -11,6 +11,8 @@ import java.util.Map;
 import java.util.Set;
 import justfatlard.illager_miners.hoard.HoardOre;
 import justfatlard.illager_miners.hoard.Hoards;
+import justfatlard.illager_miners.miner.Digger;
+import justfatlard.illager_miners.miner.Foreman;
 import justfatlard.illager_miners.miner.Miner;
 import justfatlard.illager_miners.worldgen.MinerRoom;
 import justfatlard.illager_miners.worldgen.RoomKind;
@@ -128,6 +130,17 @@ public final class HoardGrowing implements FabricClientGameTest {
 						.filter(h -> h.box().equals(box[0])).findFirst().orElse(null);
 					check(saved != null && saved.cells().equals(hoard.cells()) && saved.grown() == hoard.grown(),
 						"the hoard did not come back from its save the same");
+
+					// Its foreman gone, the diggers down tools and the hoard stops.
+					List<Mob> crew = level.getEntitiesOfClass(Mob.class,
+						AABB.of(box[0]).inflate(Digger.FOREMAN_RANGE * 2, Digger.FOREMAN_RANGE_UP * 2, Digger.FOREMAN_RANGE * 2),
+						mob -> mob instanceof Miner);
+					check(crew.stream().anyMatch(mob -> mob instanceof Foreman), "a hoard's crew has no foreman: " + crew);
+					for (Mob mob : crew) {
+						if (mob instanceof Foreman) mob.discard();
+						if (mob instanceof Digger digger) digger.lookForForemanAgain();
+					}
+					check(!Hoards.running(level, hoard), "a hoard whose foreman is gone is still running");
 
 					// The crew gone, and nobody else's either.
 					for (Mob mob : level.getEntitiesOfClass(Mob.class,

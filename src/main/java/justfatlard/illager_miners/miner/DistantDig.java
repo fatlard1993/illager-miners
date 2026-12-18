@@ -33,9 +33,10 @@ import org.jspecify.annotations.Nullable;
  * {@link #MIN_GAP} to {@link #MAX_GAP} ticks, whichever of its miners is due first: the schedule is
  * kept per 32-block cell of the world, so a crew counts once, not once per miner.
  *
- * <p>Working means alive, thinking ({@code noAi} miners are only scenery) and not in a fight, which
- * makes noise enough of its own. Each miner looks once a second, from its own tick: nothing scans
- * for crews.
+ * <p>A crew is heard through its diggers at work ({@code Digger.atWork}: with a foreman near, or
+ * dazed), alive, thinking ({@code noAi} miners are only scenery) and not in a fight, which makes
+ * noise enough of its own; a crew with no foreman, its diggers wandering, is quiet. Each digger looks
+ * once a second, from its own tick: nothing scans for crews.
  */
 public final class DistantDig {
 

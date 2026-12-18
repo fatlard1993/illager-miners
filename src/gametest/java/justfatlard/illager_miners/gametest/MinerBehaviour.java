@@ -57,7 +57,8 @@ import net.minecraft.world.phys.Vec3;
  * nothing worth farming in its drops; the
  * alarm reaching the crew, the foreman's bell lighting them up; and a digger left alone working a
  * wall, swinging at it again and again, without a block of it ever changing, nor any when it is
- * walled in away from somebody it is after.
+ * walled in away from somebody it is after. A digger with no foreman, and one fed a poisonous potato,
+ * are {@link DazedCrew}'s.
  */
 public final class MinerBehaviour implements FabricClientGameTest {
 
@@ -290,6 +291,9 @@ public final class MinerBehaviour implements FabricClientGameTest {
 				room(level, pit[0]);
 				Mob mob = Miners.spawn(level, MinerRole.DIGGER, pit[0], level.getRandom(), EntitySpawnReason.STRUCTURE);
 				worker[0] = mob.getUUID();
+				// Its foreman just outside, standing still: a digger works only with one near.
+				Mob boss = Miners.spawn(level, MinerRole.FOREMAN, pit[0].offset(5, 0, 0), level.getRandom(), EntitySpawnReason.STRUCTURE);
+				boss.setNoAi(true);
 				snapshot(level, pit[0], before);
 			});
 			session.waitTicks(400);

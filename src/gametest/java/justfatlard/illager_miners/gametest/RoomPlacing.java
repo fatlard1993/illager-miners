@@ -139,10 +139,10 @@ public final class RoomPlacing implements FabricClientGameTest {
 			check(mob.isPersistenceRequired(), kind + "'s " + ((Miner) mob).role() + " would despawn");
 		}
 		Map<MinerRole, Integer> expected = switch (kind) {
-			case CAMP -> Map.of(MinerRole.DIGGER, 2, MinerRole.LOOKOUT, 1);
-			case DEPOT -> Map.of(MinerRole.DIGGER, 2, MinerRole.LOOKOUT, 1);
+			case CAMP -> Map.of(MinerRole.DIGGER, 2, MinerRole.LOOKOUT, 1, MinerRole.FOREMAN, 1);
+			case DEPOT -> Map.of(MinerRole.DIGGER, 2, MinerRole.LOOKOUT, 1, MinerRole.FOREMAN, 1);
 			case OFFICE -> Map.of(MinerRole.FOREMAN, 1, MinerRole.DIGGER, 1, MinerRole.LOOKOUT, 1);
-			case HOARD -> Map.of(MinerRole.DIGGER, 2, MinerRole.LOOKOUT, 1);
+			case HOARD -> Map.of(MinerRole.DIGGER, 2, MinerRole.LOOKOUT, 1, MinerRole.FOREMAN, 1);
 		};
 		check(counted.equals(new EnumMap<>(expected)), kind + " has " + counted + ", not " + expected);
 		for (Mob mob : level.getEntitiesOfClass(Mob.class, AABB.of(box), mob -> mob instanceof Miner)) mob.discard();

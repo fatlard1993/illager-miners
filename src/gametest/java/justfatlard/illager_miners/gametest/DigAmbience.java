@@ -49,7 +49,7 @@ public final class DigAmbience implements FabricClientGameTest {
 				force(level, crew[0], true);
 				pad(level, crew[0].offset(30, -1, 0));
 				pad(level, crew[0].offset(70, -1, 0));
-				for (MinerRole role : List.of(MinerRole.DIGGER, MinerRole.LOOKOUT)) {
+				for (MinerRole role : List.of(MinerRole.DIGGER, MinerRole.LOOKOUT, MinerRole.FOREMAN)) {
 					Mob mob = Miners.spawn(level, role, crew[0], level.getRandom(), EntitySpawnReason.STRUCTURE);
 					check(mob != null, role + " did not spawn");
 					miners.add(mob.getUUID());

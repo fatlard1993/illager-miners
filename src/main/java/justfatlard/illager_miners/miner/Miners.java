@@ -107,6 +107,7 @@ public final class Miners {
 		PandoricalApi.content().registerModAssets(IllagerMiners.MOD_ID);
 
 		DistantDig.register();
+		Dazed.register();
 
 		// Together, among the overworld monsters, where the tab keeps "Illager" alphabetical.
 		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.SPAWN_EGGS).register(output ->

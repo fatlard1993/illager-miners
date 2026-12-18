@@ -7,7 +7,7 @@ import java.util.List;
 import java.util.Queue;
 import java.util.concurrent.ConcurrentLinkedQueue;
 import justfatlard.illager_miners.IllagerMiners;
-import justfatlard.illager_miners.miner.Miner;
+import justfatlard.illager_miners.miner.Digger;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.minecraft.core.BlockPos;
@@ -33,9 +33,10 @@ import org.jspecify.annotations.Nullable;
  *
  * <p><b>Running.</b> A hoard grows only while its mine is occupied and allowed to run: every chunk
  * the room stands in is loaded, the middle of it is entity-ticking (so its crew is actually alive
- * and moving, not frozen at the edge of what the server keeps), and at least one miner, of any kind,
- * is alive within {@link #CREW_RANGE} blocks of the room. Kill the crew and it stops for good, unless
- * somebody brings a miner back.
+ * and moving, not frozen at the edge of what the server keeps), and at least one digger at work
+ * ({@code Digger.atWork}: its foreman near, or dazed) is alive within {@link #CREW_RANGE} blocks of
+ * the room. Kill the crew, or only its foreman, and it stops, until somebody brings a working digger
+ * back.
  *
  * <p><b>Rate.</b> One block for about every {@link #INTERVAL} ticks the room has been running - five
  * minutes of play, give or take a quarter - into a free cell picked at random. Time the room spends
@@ -177,7 +178,7 @@ public final class Hoards extends SavedData {
 		if (!level.hasChunksAt(box.minX(), box.minZ(), box.maxX(), box.maxZ())) return false;
 		if (!level.isPositionEntityTicking(box.getCenter())) return false;
 		return !level.getEntitiesOfClass(Mob.class, AABB.of(box).inflate(CREW_RANGE, 4, CREW_RANGE),
-			mob -> mob instanceof Miner && mob.isAlive()).isEmpty();
+			mob -> mob instanceof Digger digger && digger.isAlive() && digger.atWork()).isEmpty();
 	}
 
 	public static Hoards get(ServerLevel level) {

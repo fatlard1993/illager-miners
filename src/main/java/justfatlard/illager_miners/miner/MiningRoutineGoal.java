@@ -34,14 +34,16 @@ import org.jspecify.annotations.Nullable;
  * is seen working the ore.
  *
  * <p>Only while it has nobody to fight: the moment it takes a target this gives way to the melee goal,
- * and it picks the routine up again a moment after the fight is over.
+ * and it picks the routine up again a moment after the fight is over. And only while it is at work
+ * ({@link Digger#atWork}): with no foreman near, a digger that is not dazed puts its tools down and
+ * wanders.
  */
 public final class MiningRoutineGoal extends Goal {
 
 	/** What a digger will swing at: rock, earth and ore, never anything built or crafted. */
 	public static final TagKey<Block> WORK_FACES = TagKey.create(Registries.BLOCK, IllagerMiners.id("work_faces"));
 	/** Faces worth walking to first. */
-	private static final TagKey<Block> ORES = TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath("c", "ores"));
+	static final TagKey<Block> ORES = TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath("c", "ores"));
 
 	/** How far from where it started, across, a digger looks for a face to work. */
 	static final int SEARCH = 6;
@@ -87,6 +89,7 @@ public final class MiningRoutineGoal extends Goal {
 	@Override
 	public boolean canUse() {
 		if (digger.getTarget() != null || !(digger.level() instanceof ServerLevel level)) return false;
+		if (digger instanceof Digger crew && !crew.atWork()) return false;
 		if (level.getGameTime() < nextTry) return false;
 		if (home == null) home = digger.blockPosition();
 		// Wandered off after somebody: work from wherever it is if home is out of reach.
@@ -112,6 +115,7 @@ public final class MiningRoutineGoal extends Goal {
 	@Override
 	public boolean canContinueToUse() {
 		if (face == null || digger.getTarget() != null) return false;
+		if (digger instanceof Digger crew && !crew.atWork()) return false;
 		if (!digger.level().hasChunkAt(face)) return false;
 		return digger.level().getBlockState(face).is(WORK_FACES);
 	}

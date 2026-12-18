@@ -45,13 +45,6 @@ public class Foreman extends Vindicator implements Miner {
 		return MinerRole.FOREMAN;
 	}
 
-	/** Heard from off down the tunnels while it works: {@link DistantDig}. */
-	@Override
-	public void tick() {
-		super.tick();
-		if (level() instanceof ServerLevel level) DistantDig.tick(level, this, role());
-	}
-
 	@Override
 	protected void populateDefaultEquipmentSlots(RandomSource random, DifficultyInstance difficulty) {
 		setItemSlot(EquipmentSlot.MAINHAND, new ItemStack(Items.DIAMOND_PICKAXE));

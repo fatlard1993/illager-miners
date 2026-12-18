@@ -13,6 +13,7 @@
 			"justfatlard.illager_miners.gametest.RoomPlacing",
 			"justfatlard.illager_miners.gametest.HoardGrowing",
 			"justfatlard.illager_miners.gametest.DigAmbience",
+			"justfatlard.illager_miners.gametest.DazedCrew",
 			"justfatlard.illager_miners.gametest.Showcase"
 		]
 	},
