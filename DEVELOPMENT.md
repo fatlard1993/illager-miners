@@ -13,7 +13,7 @@ Compiles against Pandorical's working tree as a subproject. The client gametests
 
 ## Installing
 
-Server-side, alongside Pandorical. Players with Pandorical see the miners' skins and hard hats; without it they see plain vindicators and pillagers. [Loot Ender](https://github.com/fatlard1993/loot-ender) is a `suggests`, never a dependency.
+Server-side, alongside Pandorical. Players need Pandorical on their own game to join, and it is what draws the miners' skins and hard hats. [Loot Ender](https://github.com/fatlard1993/loot-ender) is a `suggests`, never a dependency.
 
 ## How it works
 
